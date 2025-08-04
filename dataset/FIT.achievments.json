@@ -1,0 +1,565 @@
+[{
+  "_id": {
+    "$oid": "6885ec884a1923f6c3d272a5"
+  },
+  "name": "Pemula Hijau",
+  "description": "Mencapai 100 poin pertama dari semua challenge.",
+  "logo": "/images/achievements/pemula_hijau.png",
+  "requirement": {
+    "points": 100
+  },
+  "typeChallanges": "total_point"
+},
+{
+  "_id": {
+    "$oid": "6885ec884a1923f6c3d272a6"
+  },
+  "name": "Pahlawan Lingkungan",
+  "description": "Mencapai 500 poin.",
+  "logo": "/images/achievements/pahlawan_lingkungan.png",
+  "requirement": {
+    "points": 500
+  },
+  "typeChallanges": "total_point"
+},
+{
+  "_id": {
+    "$oid": "6885ec884a1923f6c3d272a7"
+  },
+  "name": "Master Bumi",
+  "description": "Mencapai 1000 poin.",
+  "logo": "/images/achievements/master_bumi.png",
+  "requirement": {
+    "points": 1000
+  },
+  "typeChallanges": "total_point"
+},
+{
+  "_id": {
+    "$oid": "6885ec884a1923f6c3d272a8"
+  },
+  "name": "Si Rajin",
+  "description": "Menyelesaikan 10 challenge apapun.",
+  "logo": "/images/achievements/si_rajin.png",
+  "requirement": {
+    "challenges_completed": 10
+  },
+  "typeChallanges": "total_challenges"
+},
+{
+  "_id": {
+    "$oid": "6885ec884a1923f6c3d272a9"
+  },
+  "name": "Aktif Terus",
+  "description": "Menyelesaikan 50 challenge apapun.",
+  "logo": "/images/achievements/aktif_terus.png",
+  "requirement": {
+    "challenges_completed": 50
+  },
+  "typeChallanges": "total_challenges"
+},
+{
+  "_id": {
+    "$oid": "6885ec884a1923f6c3d272aa"
+  },
+  "name": "Pecinta Tantangan",
+  "description": "Menyelesaikan 100 challenge apapun.",
+  "logo": "/images/achievements/pecinta_tantangan.png",
+  "requirement": {
+    "challenges_completed": 100
+  },
+  "typeChallanges": "total_challenges"
+},
+{
+  "_id": {
+    "$oid": "6885ec884a1923f6c3d272ab"
+  },
+  "name": "Anti Plastik",
+  "description": "Menyelesaikan 10 challenge daily_action tanpa plastik.",
+  "logo": "/images/achievements/anti_plastik.png",
+  "requirement": {
+    "type": "daily_action",
+    "completed": 10
+  },
+  "typeChallanges": "type_specific"
+},
+{
+  "_id": {
+    "$oid": "6885ec884a1923f6c3d272ac"
+  },
+  "name": "Raja Transportasi Umum",
+  "description": "Menyelesaikan 5 challenge transportasi umum.",
+  "logo": "/images/achievements/transportasi_umum.png",
+  "requirement": {
+    "type": "transportation",
+    "completed": 5
+  },
+  "typeChallanges": "type_specific"
+},
+{
+  "_id": {
+    "$oid": "6885ec884a1923f6c3d272ad"
+  },
+  "name": "Duta Tanaman",
+  "description": "Menyelesaikan 10 challenge menanam pohon/tanaman.",
+  "logo": "/images/achievements/duta_tanaman.png",
+  "requirement": {
+    "type": "planting",
+    "completed": 10
+  },
+  "typeChallanges": "type_specific"
+},
+{
+  "_id": {
+    "$oid": "6885ec884a1923f6c3d272ae"
+  },
+  "name": "Master Kompos",
+  "description": "Menyelesaikan 5 challenge membuat kompos.",
+  "logo": "/images/achievements/master_kompos.png",
+  "requirement": {
+    "type": "waste_management",
+    "completed": 5
+  },
+  "typeChallanges": "type_specific"
+},
+{
+  "_id": {
+    "$oid": "6885ec884a1923f6c3d272af"
+  },
+  "name": "Eco Educator",
+  "description": "Menyelesaikan 8 challenge edukasi lingkungan.",
+  "logo": "/images/achievements/eco_educator.png",
+  "requirement": {
+    "type": "education",
+    "completed": 8
+  },
+  "typeChallanges": "type_specific"
+},
+{
+  "_id": {
+    "$oid": "6885ec884a1923f6c3d272b0"
+  },
+  "name": "Komunitas Hebat",
+  "description": "Mengikuti 5 challenge komunitas.",
+  "logo": "/images/achievements/komunitas_hebat.png",
+  "requirement": {
+    "type": "community",
+    "completed": 5
+  },
+  "typeChallanges": "type_specific"
+},
+{
+  "_id": {
+    "$oid": "6885ec884a1923f6c3d272b1"
+  },
+  "name": "Anti Polusi",
+  "description": "Melaporkan 3 sumber polusi.",
+  "logo": "/images/achievements/anti_polusi.png",
+  "requirement": {
+    "type": "reporting",
+    "completed": 3
+  },
+  "typeChallanges": "type_specific"
+},
+{
+  "_id": {
+    "$oid": "6885ec884a1923f6c3d272b2"
+  },
+  "name": "Rajin Sepekan",
+  "description": "Selesaikan challenge setiap hari selama 7 hari berturut-turut.",
+  "logo": "/images/achievements/rajin_sepekan.png",
+  "requirement": {
+    "days": 7
+  },
+  "typeChallanges": "streak"
+},
+{
+  "_id": {
+    "$oid": "6885ec884a1923f6c3d272b3"
+  },
+  "name": "Rajin Sebulan",
+  "description": "Selesaikan challenge setiap hari selama 30 hari berturut-turut.",
+  "logo": "/images/achievements/rajin_sebulan.png",
+  "requirement": {
+    "days": 30
+  },
+  "typeChallanges": "streak"
+},
+{
+  "_id": {
+    "$oid": "6885ec884a1923f6c3d272b4"
+  },
+  "name": "Energi Saver",
+  "description": "Menyelesaikan 5 challenge penghematan energi.",
+  "logo": "/images/achievements/energi_saver.png",
+  "requirement": {
+    "type": "energy_saving",
+    "completed": 5
+  },
+  "typeChallanges": "type_specific"
+},
+{
+  "_id": {
+    "$oid": "6885ec884a1923f6c3d272b5"
+  },
+  "name": "Sang Pelapor",
+  "description": "Menyelesaikan 10 challenge reporting.",
+  "logo": "/images/achievements/sang_pelapor.png",
+  "requirement": {
+    "type": "reporting",
+    "completed": 10
+  },
+  "typeChallanges": "type_specific"
+},
+{
+  "_id": {
+    "$oid": "6885ec884a1923f6c3d272b6"
+  },
+  "name": "Aktivis Luar Ruangan",
+  "description": "Menyelesaikan 10 challenge outdoor_activity.",
+  "logo": "/images/achievements/aktivis_outdoor.png",
+  "requirement": {
+    "type": "outdoor_activity",
+    "completed": 10
+  },
+  "typeChallanges": "type_specific"
+},
+{
+  "_id": {
+    "$oid": "6885ec884a1923f6c3d272b7"
+  },
+  "name": "Hemat Air",
+  "description": "Menyelesaikan 5 challenge terkait penghematan air.",
+  "logo": "/images/achievements/hemat_air.png",
+  "requirement": {
+    "type": "energy_saving",
+    "completed": 5
+  },
+  "typeChallanges": "type_specific"
+},
+{
+  "_id": {
+    "$oid": "6885ec884a1923f6c3d272b8"
+  },
+  "name": "Bintang Mingguan",
+  "description": "Selesaikan minimal 10 challenge dalam 1 minggu.",
+  "logo": "/images/achievements/bintang_mingguan.png",
+  "requirement": {
+    "challenges_in_week": 10
+  },
+  "typeChallanges": "streak"
+},
+{
+  "_id": {
+    "$oid": "6885ec884a1923f6c3d272b9"
+  },
+  "name": "Bintang Bulanan",
+  "description": "Selesaikan minimal 30 challenge dalam 1 bulan.",
+  "logo": "/images/achievements/bintang_bulanan.png",
+  "requirement": {
+    "challenges_in_month": 30
+  },
+  "typeChallanges": "streak"
+},
+{
+  "_id": {
+    "$oid": "6885ec884a1923f6c3d272ba"
+  },
+  "name": "Pemulung Baik",
+  "description": "Mengumpulkan 20 sampah liar.",
+  "logo": "/images/achievements/pemulung_baik.png",
+  "requirement": {
+    "type": "outdoor_activity",
+    "completed": 20
+  },
+  "typeChallanges": "type_specific"
+},
+{
+  "_id": {
+    "$oid": "6885ec884a1923f6c3d272bb"
+  },
+  "name": "Bersih Kota",
+  "description": "Mengikuti 10 aksi bersih-bersih kota.",
+  "logo": "/images/achievements/bersih_kota.png",
+  "requirement": {
+    "type": "community",
+    "completed": 10
+  },
+  "typeChallanges": "type_specific"
+},
+{
+  "_id": {
+    "$oid": "6885ec884a1923f6c3d272bc"
+  },
+  "name": "Transportasi Hijau",
+  "description": "Tidak menggunakan kendaraan pribadi selama 7 hari berturut-turut.",
+  "logo": "/images/achievements/transportasi_hijau.png",
+  "requirement": {
+    "days": 7
+  },
+  "typeChallanges": "streak"
+},
+{
+  "_id": {
+    "$oid": "6885ec884a1923f6c3d272bd"
+  },
+  "name": "Duta Udara Bersih",
+  "description": "Menyelesaikan 20 challenge terkait polusi udara.",
+  "logo": "/images/achievements/duta_udara.png",
+  "requirement": {
+    "type": "reporting",
+    "completed": 20
+  },
+  "typeChallanges": "type_specific"
+},
+{
+  "_id": {
+    "$oid": "6885ec884a1923f6c3d272be"
+  },
+  "name": "Tanaman Penyelamat",
+  "description": "Menanam 20 tanaman.",
+  "logo": "/images/achievements/tanaman_penyelamat.png",
+  "requirement": {
+    "type": "planting",
+    "completed": 20
+  },
+  "typeChallanges": "type_specific"
+},
+{
+  "_id": {
+    "$oid": "6885ec884a1923f6c3d272bf"
+  },
+  "name": "Bersih Laut",
+  "description": "Mengikuti 3 aksi bersih pantai.",
+  "logo": "/images/achievements/bersih_laut.png",
+  "requirement": {
+    "type": "outdoor_activity",
+    "completed": 3
+  },
+  "typeChallanges": "type_specific"
+},
+{
+  "_id": {
+    "$oid": "6885ec884a1923f6c3d272c0"
+  },
+  "name": "Hemat Energi Master",
+  "description": "Mengurangi pemakaian listrik 30% dalam sebulan.",
+  "logo": "/images/achievements/hemat_energi.png",
+  "requirement": {
+    "energy_saved": "30%"
+  },
+  "typeChallanges": "type_specific"
+},
+{
+  "_id": {
+    "$oid": "6885ec884a1923f6c3d272c1"
+  },
+  "name": "Pejuang Sampah",
+  "description": "Mengikuti 50 challenge terkait pengelolaan sampah.",
+  "logo": "/images/achievements/pejuang_sampah.png",
+  "requirement": {
+    "type": "waste_management",
+    "completed": 50
+  },
+  "typeChallanges": "type_specific"
+},
+{
+  "_id": {
+    "$oid": "6885ec884a1923f6c3d272c2"
+  },
+  "name": "Rajin Edukasi",
+  "description": "Menyelesaikan 20 challenge edukasi.",
+  "logo": "/images/achievements/rajin_edukasi.png",
+  "requirement": {
+    "type": "education",
+    "completed": 20
+  },
+  "typeChallanges": "type_specific"
+},
+{
+  "_id": {
+    "$oid": "6885ec884a1923f6c3d272c3"
+  },
+  "name": "Master Tantangan",
+  "description": "Menyelesaikan 200 challenge.",
+  "logo": "/images/achievements/master_tantangan.png",
+  "requirement": {
+    "challenges_completed": 200
+  },
+  "typeChallanges": "total_challenges"
+},
+{
+  "_id": {
+    "$oid": "6885ec884a1923f6c3d272c4"
+  },
+  "name": "Komunitas Solid",
+  "description": "Mengajak 20 teman ikut challenge.",
+  "logo": "/images/achievements/komunitas_solid.png",
+  "requirement": {
+    "friends_invited": 20
+  },
+  "typeChallanges": "type_specific"
+},
+{
+  "_id": {
+    "$oid": "6885ec884a1923f6c3d272c5"
+  },
+  "name": "Detektif Polusi",
+  "description": "Melaporkan 10 pelanggaran lingkungan.",
+  "logo": "/images/achievements/detektif_polusi.png",
+  "requirement": {
+    "type": "reporting",
+    "completed": 10
+  },
+  "typeChallanges": "type_specific"
+},
+{
+  "_id": {
+    "$oid": "6885ec884a1923f6c3d272c6"
+  },
+  "name": "Pelindung Hutan",
+  "description": "Menanam 50 pohon.",
+  "logo": "/images/achievements/pelindung_hutan.png",
+  "requirement": {
+    "type": "planting",
+    "completed": 50
+  },
+  "typeChallanges": "type_specific"
+},
+{
+  "_id": {
+    "$oid": "6885ec884a1923f6c3d272c7"
+  },
+  "name": "Bersih Rumah",
+  "description": "Membersihkan rumah dari sampah plastik 100%.",
+  "logo": "/images/achievements/bersih_rumah.png",
+  "requirement": {
+    "type": "waste_management",
+    "completed": 10
+  },
+  "typeChallanges": "type_specific"
+},
+{
+  "_id": {
+    "$oid": "6885ec884a1923f6c3d272c8"
+  },
+  "name": "Eco Influencer",
+  "description": "Membuat 5 konten edukasi lingkungan.",
+  "logo": "/images/achievements/eco_influencer.png",
+  "requirement": {
+    "type": "community",
+    "completed": 5
+  },
+  "typeChallanges": "type_specific"
+},
+{
+  "_id": {
+    "$oid": "6885ec884a1923f6c3d272c9"
+  },
+  "name": "Duta Energi",
+  "description": "Mengikuti 15 challenge hemat energi.",
+  "logo": "/images/achievements/duta_energi.png",
+  "requirement": {
+    "type": "energy_saving",
+    "completed": 15
+  },
+  "typeChallanges": "type_specific"
+},
+{
+  "_id": {
+    "$oid": "6885ec884a1923f6c3d272ca"
+  },
+  "name": "Bintang Tantangan",
+  "description": "Menyelesaikan 30 challenge dalam 1 minggu.",
+  "logo": "/images/achievements/bintang_tantangan.png",
+  "requirement": {
+    "challenges_in_week": 30
+  },
+  "typeChallanges": "streak"
+},
+{
+  "_id": {
+    "$oid": "6885ec884a1923f6c3d272cb"
+  },
+  "name": "Anti Emisi",
+  "description": "Tidak menggunakan kendaraan pribadi selama 30 hari.",
+  "logo": "/images/achievements/anti_emisi.png",
+  "requirement": {
+    "days": 30
+  },
+  "typeChallanges": "streak"
+},
+{
+  "_id": {
+    "$oid": "6885ec884a1923f6c3d272cc"
+  },
+  "name": "Pionir Lingkungan",
+  "description": "Mencapai 2000 poin.",
+  "logo": "/images/achievements/pionir_lingkungan.png",
+  "requirement": {
+    "points": 2000
+  },
+  "typeChallanges": "total_point"
+},
+{
+  "_id": {
+    "$oid": "6885ec884a1923f6c3d272cd"
+  },
+  "name": "Guardian Bumi",
+  "description": "Mencapai 3000 poin.",
+  "logo": "/images/achievements/guardian_bumi.png",
+  "requirement": {
+    "points": 3000
+  },
+  "typeChallanges": "total_point"
+},
+{
+  "_id": {
+    "$oid": "6885ec884a1923f6c3d272ce"
+  },
+  "name": "Legenda Hijau",
+  "description": "Mencapai 5000 poin.",
+  "logo": "/images/achievements/legenda_hijau.png",
+  "requirement": {
+    "points": 5000
+  },
+  "typeChallanges": "total_point"
+},
+{
+  "_id": {
+    "$oid": "6885ec884a1923f6c3d272cf"
+  },
+  "name": "Pelapor Hebat",
+  "description": "Menyelesaikan 30 challenge reporting.",
+  "logo": "/images/achievements/pelapor_hebat.png",
+  "requirement": {
+    "type": "reporting",
+    "completed": 30
+  },
+  "typeChallanges": "type_specific"
+},
+{
+  "_id": {
+    "$oid": "6885ec884a1923f6c3d272d0"
+  },
+  "name": "Komunitas Champion",
+  "description": "Mengikuti 30 challenge komunitas.",
+  "logo": "/images/achievements/komunitas_champion.png",
+  "requirement": {
+    "type": "community",
+    "completed": 30
+  },
+  "typeChallanges": "type_specific"
+},
+{
+  "_id": {
+    "$oid": "6885ec884a1923f6c3d272d1"
+  },
+  "name": "Streak Master",
+  "description": "Menyelesaikan challenge setiap hari selama 60 hari berturut-turut.",
+  "logo": "/images/achievements/streak_master.png",
+  "requirement": {
+    "days": 60
+  },
+  "typeChallanges": "streak"
+}]

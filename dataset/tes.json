@@ -1,0 +1,3602 @@
+[
+  {
+    "geometry": { "type": "Point", "coordinates": [110.4, -7.2667] },
+    "city": "Ambarawa",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 16.35,
+        "PM2_5": 4.05,
+        "NO2": 0.03,
+        "SO2": 0.18,
+        "CO": 66.46,
+        "Temperature": 28.3,
+        "Humidity": 64
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [110.405, -7.1381] },
+    "city": "Ungaran",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 12.29,
+        "PM2_5": 3.91,
+        "NO2": 0.43,
+        "SO2": 0.44,
+        "CO": 79.87,
+        "Temperature": 30.49,
+        "Humidity": 55
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [110.2167, -7.4667] },
+    "city": "Magelang",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 18.8,
+        "PM2_5": 4.3,
+        "NO2": 0.03,
+        "SO2": 0.2,
+        "CO": 66.34,
+        "Temperature": 28.51,
+        "Humidity": 74
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [110.4225, -6.99] },
+    "city": "Semarang",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 9.68,
+        "PM2_5": 3.88,
+        "NO2": 0.82,
+        "SO2": 0.71,
+        "CO": 93.31,
+        "Temperature": 33.08,
+        "Humidity": 51
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [110.8167, -7.5667] },
+    "city": "Surakarta",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 13.62,
+        "PM2_5": 3.86,
+        "NO2": 0.07,
+        "SO2": 0.17,
+        "CO": 67.62,
+        "Temperature": 30.7,
+        "Humidity": 69
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [110.3644, -7.8014] },
+    "city": "Yogyakarta",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 23.69,
+        "PM2_5": 4.79,
+        "NO2": 0.03,
+        "SO2": 0.23,
+        "CO": 66.1,
+        "Temperature": 29.01,
+        "Humidity": 72
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [110.3644, -7.8014] },
+    "city": "Sonosari",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 23.69,
+        "PM2_5": 4.79,
+        "NO2": 0.03,
+        "SO2": 0.23,
+        "CO": 66.1,
+        "Temperature": 29.01,
+        "Humidity": 72
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [110.9778, -7.6033] },
+    "city": "Karanganyar",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 16.77,
+        "PM2_5": 4.18,
+        "NO2": 0.05,
+        "SO2": 0.19,
+        "CO": 66.8,
+        "Temperature": 30.51,
+        "Humidity": 65
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [111.1644, -7.3682] },
+    "city": "Mantingan",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 8.26,
+        "PM2_5": 3.32,
+        "NO2": 0.12,
+        "SO2": 0.15,
+        "CO": 69.44,
+        "Temperature": 31.01,
+        "Humidity": 62
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [111.0347, -6.7415] },
+    "city": "Pati",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 6.64,
+        "PM2_5": 4.33,
+        "NO2": 2.85,
+        "SO2": 1.78,
+        "CO": 146.04,
+        "Temperature": 31.34,
+        "Humidity": 66
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [110.6667, -6.5333] },
+    "city": "Jepara",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 24.39,
+        "PM2_5": 16.76,
+        "NO2": 8.95,
+        "SO2": 6.16,
+        "CO": 365.99,
+        "Temperature": 30.27,
+        "Humidity": 64
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 2, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [109.7304, -6.9081] },
+    "city": "Batang",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 12.26,
+        "PM2_5": 3.97,
+        "NO2": 0.86,
+        "SO2": 1.21,
+        "CO": 82.67,
+        "Temperature": 31.72,
+        "Humidity": 66
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [109.6667, -6.8833] },
+    "city": "Pekalongan",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 12.26,
+        "PM2_5": 3.97,
+        "NO2": 0.86,
+        "SO2": 1.21,
+        "CO": 82.67,
+        "Temperature": 31.61,
+        "Humidity": 66
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [109.5133, -7.4722] },
+    "city": "Mandiraja Kulon",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 21.51,
+        "PM2_5": 4.47,
+        "NO2": 0.03,
+        "SO2": 0.21,
+        "CO": 66.17,
+        "Temperature": 29.56,
+        "Humidity": 90
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [109.5057, -7.1786] },
+    "city": "Tlagasana",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 15.41,
+        "PM2_5": 4.04,
+        "NO2": 0.43,
+        "SO2": 0.63,
+        "CO": 73.27,
+        "Temperature": 28.5,
+        "Humidity": 84
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [109.5167, -7.6] },
+    "city": "Gombong",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 21.51,
+        "PM2_5": 4.47,
+        "NO2": 0.03,
+        "SO2": 0.21,
+        "CO": 66.17,
+        "Temperature": 29.74,
+        "Humidity": 88
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [111.5231, -7.63] },
+    "city": "Madiun",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 14.16,
+        "PM2_5": 3.79,
+        "NO2": 0.1,
+        "SO2": 0.18,
+        "CO": 68.54,
+        "Temperature": 30.17,
+        "Humidity": 55
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [109.4514, -6.8961] },
+    "city": "Petarukan",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 11.91,
+        "PM2_5": 3.88,
+        "NO2": 0.83,
+        "SO2": 1.07,
+        "CO": 80.33,
+        "Temperature": 31.14,
+        "Humidity": 71
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [109.2417, -7.4278] },
+    "city": "Purwokerto",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 21.37,
+        "PM2_5": 4.43,
+        "NO2": 0.03,
+        "SO2": 0.21,
+        "CO": 66.04,
+        "Temperature": 29.61,
+        "Humidity": 98
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [109.1375, -6.8675] },
+    "city": "Tegal",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 11.58,
+        "PM2_5": 3.8,
+        "NO2": 0.67,
+        "SO2": 0.72,
+        "CO": 77.41,
+        "Temperature": 30.54,
+        "Humidity": 77
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [110.459, -5.8192] },
+    "city": "Karimunjawa",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 66.31,
+        "PM2_5": 49.79,
+        "NO2": 18.53,
+        "SO2": 16.55,
+        "CO": 734.15,
+        "Temperature": 27.87,
+        "Humidity": 75
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 2, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [109.017, -7.7167] },
+    "city": "Cilacap",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 23.64,
+        "PM2_5": 4.61,
+        "NO2": 0.03,
+        "SO2": 0.22,
+        "CO": 66.03,
+        "Temperature": 29.45,
+        "Humidity": 89
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [112.0047, -7.8111] },
+    "city": "Kediri",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 17.02,
+        "PM2_5": 3.76,
+        "NO2": 0.03,
+        "SO2": 0.17,
+        "CO": 65.83,
+        "Temperature": 28.4,
+        "Humidity": 41
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [112.05, -6.9] },
+    "city": "Tuban",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 7.93,
+        "PM2_5": 3.92,
+        "NO2": 1.83,
+        "SO2": 0.81,
+        "CO": 133.77,
+        "Temperature": 29.49,
+        "Humidity": 65
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [108.8828, -7.58] },
+    "city": "Rawajaya",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 21,
+        "PM2_5": 4.35,
+        "NO2": 0.03,
+        "SO2": 0.21,
+        "CO": 66.02,
+        "Temperature": 29.48,
+        "Humidity": 90
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [112.15, -8.1] },
+    "city": "Blitar",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 19.58,
+        "PM2_5": 4.01,
+        "NO2": 0.03,
+        "SO2": 0.18,
+        "CO": 65.76,
+        "Temperature": 26.59,
+        "Humidity": 49
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [112.4336, -7.4722] },
+    "city": "Mojokerto",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 12.48,
+        "PM2_5": 3.19,
+        "NO2": 0.4,
+        "SO2": 0.23,
+        "CO": 79.72,
+        "Temperature": 28.84,
+        "Humidity": 60
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [108.5414, -7.3695] },
+    "city": "Banjar",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 19.37,
+        "PM2_5": 4.14,
+        "NO2": 0.03,
+        "SO2": 0.2,
+        "CO": 65.99,
+        "Temperature": 29.13,
+        "Humidity": 91
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [108.5372, -7.6914] },
+    "city": "Parigi",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 22.41,
+        "PM2_5": 4.36,
+        "NO2": 0.03,
+        "SO2": 0.22,
+        "CO": 66.2,
+        "Temperature": 28.87,
+        "Humidity": 87
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [108.5574, -6.7071] },
+    "city": "Cirebon",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 8.71,
+        "PM2_5": 3.66,
+        "NO2": 0.51,
+        "SO2": 0.31,
+        "CO": 79.33,
+        "Temperature": 32.05,
+        "Humidity": 62
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [108.4844, -6.9764] },
+    "city": "Kuningan",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 12.27,
+        "PM2_5": 3.82,
+        "NO2": 0.35,
+        "SO2": 0.27,
+        "CO": 74.87,
+        "Temperature": 27.59,
+        "Humidity": 73
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [112.525, -7.872] },
+    "city": "Batu",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 17.23,
+        "PM2_5": 3.54,
+        "NO2": 0.03,
+        "SO2": 0.16,
+        "CO": 65.72,
+        "Temperature": 20.08,
+        "Humidity": 68
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [108.4858, -6.7544] },
+    "city": "Sumber",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 8.71,
+        "PM2_5": 3.66,
+        "NO2": 0.51,
+        "SO2": 0.31,
+        "CO": 79.33,
+        "Temperature": 32.2,
+        "Humidity": 60
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [108.4244, -7.7422] },
+    "city": "Cimerak",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 22.41,
+        "PM2_5": 4.36,
+        "NO2": 0.03,
+        "SO2": 0.22,
+        "CO": 66.2,
+        "Temperature": 28.3,
+        "Humidity": 85
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [108.3336, -7.3281] },
+    "city": "Ciamis",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 20.01,
+        "PM2_5": 4.13,
+        "NO2": 0.03,
+        "SO2": 0.2,
+        "CO": 66.04,
+        "Temperature": 28.74,
+        "Humidity": 87
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [112.62, -7.98] },
+    "city": "Malang",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 17.41,
+        "PM2_5": 3.42,
+        "NO2": 0.03,
+        "SO2": 0.16,
+        "CO": 65.59,
+        "Temperature": 24.12,
+        "Humidity": 69
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [112.6658, -7.8925] },
+    "city": "Singosari",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 17.41,
+        "PM2_5": 3.42,
+        "NO2": 0.03,
+        "SO2": 0.16,
+        "CO": 65.59,
+        "Temperature": 24.61,
+        "Humidity": 67
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [112.7378, -7.2458] },
+    "city": "Surabaya",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 11.04,
+        "PM2_5": 3.08,
+        "NO2": 0.73,
+        "SO2": 0.32,
+        "CO": 91.32,
+        "Temperature": 31.64,
+        "Humidity": 60
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [112.7493, -7.2729] },
+    "city": "Gubeng",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 11.04,
+        "PM2_5": 3.08,
+        "NO2": 0.73,
+        "SO2": 0.32,
+        "CO": 91.32,
+        "Temperature": 31.59,
+        "Humidity": 61
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [112.7, -7.83] },
+    "city": "Lawang",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 17.41,
+        "PM2_5": 3.42,
+        "NO2": 0.03,
+        "SO2": 0.16,
+        "CO": 65.59,
+        "Temperature": 25.27,
+        "Humidity": 65
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [112.7519, -7.0253] },
+    "city": "Bangkalan",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 10.81,
+        "PM2_5": 3.89,
+        "NO2": 1.94,
+        "SO2": 0.84,
+        "CO": 130.92,
+        "Temperature": 30.33,
+        "Humidity": 59
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [112.7846, -7.5978] },
+    "city": "Bangil",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 13.16,
+        "PM2_5": 3.19,
+        "NO2": 0.49,
+        "SO2": 0.26,
+        "CO": 82.72,
+        "Temperature": 29.57,
+        "Humidity": 62
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [108.1975, -7.3161] },
+    "city": "Tasikmalaya",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 20.64,
+        "PM2_5": 4.12,
+        "NO2": 0.03,
+        "SO2": 0.2,
+        "CO": 66.09,
+        "Temperature": 28.48,
+        "Humidity": 83
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [108.2278, -6.8353] },
+    "city": "Majalengka",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 12.92,
+        "PM2_5": 3.84,
+        "NO2": 0.28,
+        "SO2": 0.24,
+        "CO": 73.5,
+        "Temperature": 32.33,
+        "Humidity": 58
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [108.1106, -7.3497] },
+    "city": "Singaparna",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 20.64,
+        "PM2_5": 4.12,
+        "NO2": 0.03,
+        "SO2": 0.2,
+        "CO": 66.09,
+        "Temperature": 28.4,
+        "Humidity": 82
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [108.3242, -6.3528] },
+    "city": "Indramayu",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 31.07,
+        "PM2_5": 19.88,
+        "NO2": 13.96,
+        "SO2": 4.98,
+        "CO": 586.34,
+        "Temperature": 32.06,
+        "Humidity": 66
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 2, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [112.9065, -7.6406] },
+    "city": "Pasuruan",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 15.71,
+        "PM2_5": 3.25,
+        "NO2": 0.31,
+        "SO2": 0.23,
+        "CO": 75.58,
+        "Temperature": 30.07,
+        "Humidity": 61
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [107.9, -7.2167] },
+    "city": "Garut",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 19.69,
+        "PM2_5": 4.01,
+        "NO2": 0.03,
+        "SO2": 0.19,
+        "CO": 66.06,
+        "Temperature": 28.03,
+        "Humidity": 66
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [107.8856, -7.215] },
+    "city": "Tarogong",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 19.69,
+        "PM2_5": 4.01,
+        "NO2": 0.03,
+        "SO2": 0.19,
+        "CO": 66.06,
+        "Temperature": 28.03,
+        "Humidity": 66
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [107.9208, -6.84] },
+    "city": "Sumedang",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 13.42,
+        "PM2_5": 3.8,
+        "NO2": 0.16,
+        "SO2": 0.19,
+        "CO": 70.5,
+        "Temperature": 30.19,
+        "Humidity": 58
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [107.9169, -6.5167] },
+    "city": "Baleraja",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 20.07,
+        "PM2_5": 11.25,
+        "NO2": 7.68,
+        "SO2": 2.62,
+        "CO": 343.83,
+        "Temperature": 33.48,
+        "Humidity": 56
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [113.2167, -7.75] },
+    "city": "Probolinggo",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 15.07,
+        "PM2_5": 3.21,
+        "NO2": 0.29,
+        "SO2": 0.24,
+        "CO": 75.3,
+        "Temperature": 30.09,
+        "Humidity": 62
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [107.7614, -6.5714] },
+    "city": "Subang",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 15.35,
+        "PM2_5": 8.09,
+        "NO2": 4.94,
+        "SO2": 1.64,
+        "CO": 239.33,
+        "Temperature": 33.03,
+        "Humidity": 58
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [107.6097, -6.912] },
+    "city": "Bandung",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 13.27,
+        "PM2_5": 3.75,
+        "NO2": 0.12,
+        "SO2": 0.18,
+        "CO": 68.87,
+        "Temperature": 28.53,
+        "Humidity": 58
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [113.4718, -7.1574] },
+    "city": "Pamekasan",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 13.37,
+        "PM2_5": 6.38,
+        "NO2": 3.85,
+        "SO2": 3.26,
+        "CO": 160.14,
+        "Temperature": 29.79,
+        "Humidity": 62
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [107.5548, -6.8712] },
+    "city": "Cimahi",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 13.12,
+        "PM2_5": 3.69,
+        "NO2": 0.07,
+        "SO2": 0.16,
+        "CO": 67.24,
+        "Temperature": 28.82,
+        "Humidity": 60
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [107.5167, -7.0372] },
+    "city": "Soreang",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 15.45,
+        "PM2_5": 3.73,
+        "NO2": 0.05,
+        "SO2": 0.17,
+        "CO": 66.62,
+        "Temperature": 27.81,
+        "Humidity": 60
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [107.4779, -6.8435] },
+    "city": "Padalarang",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 13.12,
+        "PM2_5": 3.69,
+        "NO2": 0.07,
+        "SO2": 0.16,
+        "CO": 67.24,
+        "Temperature": 28.78,
+        "Humidity": 60
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [107.4472, -6.5533] },
+    "city": "Purwakarta",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 10.63,
+        "PM2_5": 4.92,
+        "NO2": 2.14,
+        "SO2": 0.63,
+        "CO": 132.51,
+        "Temperature": 33.82,
+        "Humidity": 57
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [113.6873, -8.1727] },
+    "city": "Jember",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 19.23,
+        "PM2_5": 3.55,
+        "NO2": 0.03,
+        "SO2": 0.18,
+        "CO": 64.93,
+        "Temperature": 27.57,
+        "Humidity": 72
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [113.8496, -7.0049] },
+    "city": "Sumenep",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 10.16,
+        "PM2_5": 4.27,
+        "NO2": 2.82,
+        "SO2": 2.1,
+        "CO": 143.95,
+        "Temperature": 29.01,
+        "Humidity": 62
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [107.295, -6.3125] },
+    "city": "Karawang",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 9.86,
+        "PM2_5": 5.41,
+        "NO2": 2.97,
+        "SO2": 0.84,
+        "CO": 160.11,
+        "Temperature": 34.21,
+        "Humidity": 59
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [107.1408, -6.82] },
+    "city": "Cianjur",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 13.25,
+        "PM2_5": 3.62,
+        "NO2": 0.05,
+        "SO2": 0.15,
+        "CO": 66.39,
+        "Temperature": 30.89,
+        "Humidity": 60
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [107.041, -6.733] },
+    "city": "Cipanas",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 11.18,
+        "PM2_5": 3.6,
+        "NO2": 0.05,
+        "SO2": 0.14,
+        "CO": 66.55,
+        "Temperature": 27.16,
+        "Humidity": 62
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [113.9836, -8.1324] },
+    "city": "Slateng Dua",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 19.71,
+        "PM2_5": 3.64,
+        "NO2": 0.03,
+        "SO2": 0.19,
+        "CO": 64.89,
+        "Temperature": 19.61,
+        "Humidity": 85
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [106.9315, -6.9181] },
+    "city": "Sukabumi",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 13.32,
+        "PM2_5": 3.59,
+        "NO2": 0.03,
+        "SO2": 0.15,
+        "CO": 65.96,
+        "Temperature": 29.15,
+        "Humidity": 66
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [107, -6.2333] },
+    "city": "Bekasi",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 9.25,
+        "PM2_5": 4.62,
+        "NO2": 1.79,
+        "SO2": 0.56,
+        "CO": 124.44,
+        "Temperature": 34.65,
+        "Humidity": 58
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [106.9473, -6.2138] },
+    "city": "Cakung",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 8.64,
+        "PM2_5": 3.84,
+        "NO2": 0.57,
+        "SO2": 0.28,
+        "CO": 88.01,
+        "Temperature": 34.69,
+        "Humidity": 58
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [106.842, -6.485] },
+    "city": "Cibinong",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 10.01,
+        "PM2_5": 3.7,
+        "NO2": 0.31,
+        "SO2": 0.21,
+        "CO": 76.96,
+        "Temperature": 34.24,
+        "Humidity": 53
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [106.8591, -6.3645] },
+    "city": "Cimanggis",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 8.64,
+        "PM2_5": 3.84,
+        "NO2": 0.57,
+        "SO2": 0.28,
+        "CO": 88.01,
+        "Temperature": 34.71,
+        "Humidity": 53
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [106.7972, -6.5966] },
+    "city": "Bogor",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 10.95,
+        "PM2_5": 3.74,
+        "NO2": 0.23,
+        "SO2": 0.19,
+        "CO": 73.15,
+        "Temperature": 32.67,
+        "Humidity": 64
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [106.8225, -6.394] },
+    "city": "Depok",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 8.64,
+        "PM2_5": 3.84,
+        "NO2": 0.57,
+        "SO2": 0.28,
+        "CO": 88.01,
+        "Temperature": 34.72,
+        "Humidity": 51
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [106.8176, -6.3704] },
+    "city": "Beji",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 8.64,
+        "PM2_5": 3.84,
+        "NO2": 0.57,
+        "SO2": 0.28,
+        "CO": 88.01,
+        "Temperature": 34.72,
+        "Humidity": 51
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [106.8, -6.3711] },
+    "city": "Curug",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 8.64,
+        "PM2_5": 3.84,
+        "NO2": 0.57,
+        "SO2": 0.28,
+        "CO": 88.01,
+        "Temperature": 34.72,
+        "Humidity": 51
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [106.7647, -6.4086] },
+    "city": "Sawangan",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 10.95,
+        "PM2_5": 3.74,
+        "NO2": 0.23,
+        "SO2": 0.19,
+        "CO": 73.15,
+        "Temperature": 34.53,
+        "Humidity": 52
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [106.7833, -6.3333] },
+    "city": "Cinere",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 9.85,
+        "PM2_5": 3.91,
+        "NO2": 0.42,
+        "SO2": 0.24,
+        "CO": 80.61,
+        "Temperature": 34.65,
+        "Humidity": 53
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [106.8275, -6.175] },
+    "city": "Jakarta",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 7.27,
+        "PM2_5": 3.97,
+        "NO2": 0.85,
+        "SO2": 0.35,
+        "CO": 99.04,
+        "Temperature": 34.59,
+        "Humidity": 61
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [106.622, -7.3578] },
+    "city": "Tegalbuleud",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 17.38,
+        "PM2_5": 3.63,
+        "NO2": 0.04,
+        "SO2": 0.18,
+        "CO": 66.04,
+        "Temperature": 31.98,
+        "Humidity": 73
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [106.7619, -6.3111] },
+    "city": "Ciputat",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 9.85,
+        "PM2_5": 3.91,
+        "NO2": 0.42,
+        "SO2": 0.24,
+        "CO": 80.61,
+        "Temperature": 34.6,
+        "Humidity": 56
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [106.7181, -6.2889] },
+    "city": "Sangereng",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 9.85,
+        "PM2_5": 3.91,
+        "NO2": 0.42,
+        "SO2": 0.24,
+        "CO": 80.61,
+        "Temperature": 34.59,
+        "Humidity": 59
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [106.6511, -6.4947] },
+    "city": "Cikupa",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 10.95,
+        "PM2_5": 3.74,
+        "NO2": 0.23,
+        "SO2": 0.19,
+        "CO": 73.15,
+        "Temperature": 34.07,
+        "Humidity": 57
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [106.632, -6.5742] },
+    "city": "Leuwiliang",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 10.95,
+        "PM2_5": 3.74,
+        "NO2": 0.23,
+        "SO2": 0.19,
+        "CO": 73.15,
+        "Temperature": 33.26,
+        "Humidity": 60
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [106.7019, -6.2811] },
+    "city": "Pondokaren",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 9.85,
+        "PM2_5": 3.91,
+        "NO2": 0.42,
+        "SO2": 0.24,
+        "CO": 80.61,
+        "Temperature": 34.59,
+        "Humidity": 59
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [106.6969, -6.2656] },
+    "city": "Perigi Dua",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 9.85,
+        "PM2_5": 3.91,
+        "NO2": 0.42,
+        "SO2": 0.24,
+        "CO": 80.61,
+        "Temperature": 34.44,
+        "Humidity": 62
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [114.3669, -8.2186] },
+    "city": "Banyuwangi",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 21.34,
+        "PM2_5": 3.92,
+        "NO2": 0.03,
+        "SO2": 0.2,
+        "CO": 64.68,
+        "Temperature": 24.65,
+        "Humidity": 89
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [106.5439, -6.9878] },
+    "city": "Pelabuhanratu",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 14.33,
+        "PM2_5": 3.6,
+        "NO2": 0.04,
+        "SO2": 0.16,
+        "CO": 65.65,
+        "Temperature": 28.24,
+        "Humidity": 79
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [106.65, -6.3333] },
+    "city": "Cisauk",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 9.85,
+        "PM2_5": 3.91,
+        "NO2": 0.42,
+        "SO2": 0.24,
+        "CO": 80.61,
+        "Temperature": 34.4,
+        "Humidity": 60
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [106.6403, -6.1703] },
+    "city": "Tangerang",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 8.75,
+        "PM2_5": 4.07,
+        "NO2": 0.61,
+        "SO2": 0.29,
+        "CO": 88.04,
+        "Temperature": 34.19,
+        "Humidity": 69
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [106.6381, -6.0989] },
+    "city": "Teluknaga",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 8.75,
+        "PM2_5": 4.07,
+        "NO2": 0.61,
+        "SO2": 0.29,
+        "CO": 88.04,
+        "Temperature": 33.99,
+        "Humidity": 75
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [106.5784, -6.1143] },
+    "city": "Sepatan",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 10.24,
+        "PM2_5": 4.18,
+        "NO2": 0.38,
+        "SO2": 0.24,
+        "CO": 77.06,
+        "Temperature": 34.14,
+        "Humidity": 69
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [106.53, -6.1703] },
+    "city": "Pasarkemis",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 10.24,
+        "PM2_5": 4.18,
+        "NO2": 0.38,
+        "SO2": 0.24,
+        "CO": 77.06,
+        "Temperature": 34.22,
+        "Humidity": 65
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [106.4853, -6.316] },
+    "city": "Jambe",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 11.06,
+        "PM2_5": 3.98,
+        "NO2": 0.26,
+        "SO2": 0.21,
+        "CO": 73.21,
+        "Temperature": 34.21,
+        "Humidity": 63
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [106.4667, -6.2667] },
+    "city": "Tigaraksa",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 11.06,
+        "PM2_5": 3.98,
+        "NO2": 0.26,
+        "SO2": 0.21,
+        "CO": 73.21,
+        "Temperature": 34.23,
+        "Humidity": 64
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [106.4167, -6.0667] },
+    "city": "Kronjo",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 10.24,
+        "PM2_5": 4.18,
+        "NO2": 0.38,
+        "SO2": 0.24,
+        "CO": 77.06,
+        "Temperature": 34.19,
+        "Humidity": 67
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [106.38, -6.1314] },
+    "city": "Kresek",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 11.72,
+        "PM2_5": 4.29,
+        "NO2": 0.14,
+        "SO2": 0.18,
+        "CO": 66.07,
+        "Temperature": 34.19,
+        "Humidity": 66
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [106.25, -6.3667] },
+    "city": "Rangkasbitung",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 12.27,
+        "PM2_5": 4.05,
+        "NO2": 0.11,
+        "SO2": 0.17,
+        "CO": 65.81,
+        "Temperature": 34.05,
+        "Humidity": 65
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [112.5434, -3.3871] },
+    "city": "Kuala Pembuang",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 11.7,
+        "PM2_5": 4.27,
+        "NO2": 0.13,
+        "SO2": 0.18,
+        "CO": 87.26,
+        "Temperature": 28.57,
+        "Humidity": 74
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [106.1503, -6.12] },
+    "city": "Serang",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 12,
+        "PM2_5": 4.31,
+        "NO2": 0.12,
+        "SO2": 0.17,
+        "CO": 65.15,
+        "Temperature": 33.83,
+        "Humidity": 67
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [106.1036, -6.1116] },
+    "city": "Tatakan",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 12,
+        "PM2_5": 4.31,
+        "NO2": 0.12,
+        "SO2": 0.17,
+        "CO": 65.15,
+        "Temperature": 33.2,
+        "Humidity": 68
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  },
+  {
+    "geometry": { "type": "Point", "coordinates": [110.4995353, -7.3302642] },
+    "city": "Salatiga",
+    "healthStatus": {
+      "status": "Good",
+      "AQI": 1,
+      "property": {
+        "PM10": 14.9,
+        "PM2_5": 3.93,
+        "NO2": 0.03,
+        "SO2": 0.17,
+        "CO": 66.43,
+        "Temperature": 28.49,
+        "Humidity": 69
+      }
+    },
+    "plantRecommendation": {
+      "input_levels": { "NO2": 1, "PM2_5": 1, "SO2": 1 },
+      "recommendations": [
+        { "Nama": "Mahoni", "Skor_API": 100, "Skor_APTI": 28.08 },
+        { "Nama": "Mangga", "Skor_API": 100, "Skor_APTI": 27.97 },
+        { "Nama": "Beringin Putih", "Skor_API": 94, "Skor_APTI": 23.93 },
+        { "Nama": "Jambu Biji", "Skor_API": 88, "Skor_APTI": 31.75 },
+        { "Nama": "Beringin India", "Skor_API": 88, "Skor_APTI": 18.65 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.03 },
+        { "Nama": "Bodhi/Beringin Suci", "Skor_API": 88, "Skor_APTI": 21.62 },
+        { "Nama": "Mangga", "Skor_API": 88, "Skor_APTI": 19.65 },
+        {
+          "Nama": "Azadirachta indica A. Juss",
+          "Skor_API": 69,
+          "Skor_APTI": 19.01
+        }
+      ],
+      "status": "success"
+    }
+  }
+]

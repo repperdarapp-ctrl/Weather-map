@@ -1,0 +1,990 @@
+[{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d27241"
+  },
+  "name": "Tidak menggunakan plastik sekali pakai hari ini",
+  "typeChallange": "daily_action",
+  "durationType": "daily",
+  "point": 10,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d27242"
+  },
+  "name": "Membawa botol minum sendiri",
+  "typeChallange": "daily_action",
+  "durationType": "daily",
+  "point": 8,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d27243"
+  },
+  "name": "Mematikan lampu saat tidak digunakan",
+  "typeChallange": "daily_action",
+  "durationType": "daily",
+  "point": 5,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d27244"
+  },
+  "name": "Mengurangi penggunaan AC selama 1 jam",
+  "typeChallange": "daily_action",
+  "durationType": "daily",
+  "point": 7,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d27245"
+  },
+  "name": "Tidak membakar sampah hari ini",
+  "typeChallange": "daily_action",
+  "durationType": "daily",
+  "point": 12,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d27246"
+  },
+  "name": "Menggunakan kipas angin daripada AC",
+  "typeChallange": "daily_action",
+  "durationType": "daily",
+  "point": 6,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d27247"
+  },
+  "name": "Memilah sampah organik dan anorganik",
+  "typeChallange": "daily_action",
+  "durationType": "daily",
+  "point": 10,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d27248"
+  },
+  "name": "Membawa tas belanja sendiri",
+  "typeChallange": "daily_action",
+  "durationType": "daily",
+  "point": 8,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d27249"
+  },
+  "name": "Berjalan kaki minimal 1 km",
+  "typeChallange": "daily_action",
+  "durationType": "daily",
+  "point": 10,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d2724a"
+  },
+  "name": "Tidak menggunakan kendaraan bermotor untuk perjalanan <2 km",
+  "typeChallange": "daily_action",
+  "durationType": "daily",
+  "point": 12,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d2724b"
+  },
+  "name": "Menggunakan transportasi umum hari ini",
+  "typeChallange": "daily_action",
+  "durationType": "daily",
+  "point": 10,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d2724c"
+  },
+  "name": "Tidak membeli air dalam kemasan plastik",
+  "typeChallange": "daily_action",
+  "durationType": "daily",
+  "point": 8,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d2724d"
+  },
+  "name": "Mengurangi penggunaan tisu",
+  "typeChallange": "daily_action",
+  "durationType": "daily",
+  "point": 5,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d2724e"
+  },
+  "name": "Tidak membeli fast food berkemasan plastik",
+  "typeChallange": "daily_action",
+  "durationType": "daily",
+  "point": 8,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d2724f"
+  },
+  "name": "Membuang sampah pada tempatnya minimal 5 kali",
+  "typeChallange": "daily_action",
+  "durationType": "daily",
+  "point": 6,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d27250"
+  },
+  "name": "Jogging minimal 3 km",
+  "typeChallange": "outdoor_activity",
+  "durationType": "daily",
+  "point": 12,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d27251"
+  },
+  "name": "Bersepeda minimal 5 km",
+  "typeChallange": "outdoor_activity",
+  "durationType": "daily",
+  "point": 12,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d27252"
+  },
+  "name": "Ikut kerja bakti membersihkan lingkungan",
+  "typeChallange": "outdoor_activity",
+  "durationType": "weekly",
+  "point": 15,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d27253"
+  },
+  "name": "Membersihkan selokan atau area sekitar rumah",
+  "typeChallange": "outdoor_activity",
+  "durationType": "weekly",
+  "point": 10,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d27254"
+  },
+  "name": "Mengajak teman membersihkan taman kota",
+  "typeChallange": "outdoor_activity",
+  "durationType": "weekly",
+  "point": 15,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d27255"
+  },
+  "name": "Membersihkan sampah di pantai atau sungai",
+  "typeChallange": "outdoor_activity",
+  "durationType": "weekly",
+  "point": 18,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d27256"
+  },
+  "name": "Hiking tanpa meninggalkan sampah",
+  "typeChallange": "outdoor_activity",
+  "durationType": "weekly",
+  "point": 12,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d27257"
+  },
+  "name": "Menanam pohon di area terbuka",
+  "typeChallange": "outdoor_activity",
+  "durationType": "weekly",
+  "point": 15,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d27258"
+  },
+  "name": "Membuat kebun vertikal di rumah",
+  "typeChallange": "outdoor_activity",
+  "durationType": "monthly",
+  "point": 14,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d27259"
+  },
+  "name": "Mengunjungi taman kota & mendata pohon yang ada",
+  "typeChallange": "outdoor_activity",
+  "durationType": "weekly",
+  "point": 10,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d2725a"
+  },
+  "name": "Membuat lubang biopori di rumah",
+  "typeChallange": "outdoor_activity",
+  "durationType": "weekly",
+  "point": 12,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d2725b"
+  },
+  "name": "Membawa pulang minimal 10 sampah plastik dari luar",
+  "typeChallange": "outdoor_activity",
+  "durationType": "weekly",
+  "point": 15,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d2725c"
+  },
+  "name": "Membaca 1 artikel tentang polusi udara",
+  "typeChallange": "education",
+  "durationType": "daily",
+  "point": 8,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d2725d"
+  },
+  "name": "Membaca 1 artikel tentang perubahan iklim",
+  "typeChallange": "education",
+  "durationType": "daily",
+  "point": 8,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d2725e"
+  },
+  "name": "Menonton 1 video edukasi lingkungan",
+  "typeChallange": "education",
+  "durationType": "daily",
+  "point": 7,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d2725f"
+  },
+  "name": "Membaca panduan memilah sampah",
+  "typeChallange": "education",
+  "durationType": "daily",
+  "point": 8,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d27260"
+  },
+  "name": "Mengikuti webinar tentang lingkungan",
+  "typeChallange": "education",
+  "durationType": "weekly",
+  "point": 12,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d27261"
+  },
+  "name": "Membagikan 1 fakta polusi di media sosial",
+  "typeChallange": "education",
+  "durationType": "weekly",
+  "point": 8,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d27262"
+  },
+  "name": "Membaca artikel tentang energi terbarukan",
+  "typeChallange": "education",
+  "durationType": "daily",
+  "point": 8,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d27263"
+  },
+  "name": "Mempelajari cara kompos organik",
+  "typeChallange": "education",
+  "durationType": "weekly",
+  "point": 10,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d27264"
+  },
+  "name": "Mempelajari cara menghemat energi listrik",
+  "typeChallange": "education",
+  "durationType": "weekly",
+  "point": 10,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d27265"
+  },
+  "name": "Mengikuti kuis edukasi polusi udara",
+  "typeChallange": "education",
+  "durationType": "weekly",
+  "point": 8,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d27266"
+  },
+  "name": "Membaca laporan kualitas udara di kota sendiri",
+  "typeChallange": "education",
+  "durationType": "weekly",
+  "point": 8,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d27267"
+  },
+  "name": "Mengunduh aplikasi pemantau udara",
+  "typeChallange": "education",
+  "durationType": "daily",
+  "point": 6,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d27268"
+  },
+  "name": "Mengajak minimal 3 teman ikut challenge",
+  "typeChallange": "community",
+  "durationType": "weekly",
+  "point": 12,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d27269"
+  },
+  "name": "Mengadakan diskusi lingkungan kecil",
+  "typeChallange": "community",
+  "durationType": "weekly",
+  "point": 12,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d2726a"
+  },
+  "name": "Membagikan tips hemat energi di grup chat",
+  "typeChallange": "community",
+  "durationType": "weekly",
+  "point": 10,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d2726b"
+  },
+  "name": "Mengajak keluarga memilah sampah bersama",
+  "typeChallange": "community",
+  "durationType": "weekly",
+  "point": 12,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d2726c"
+  },
+  "name": "Membagikan 1 postingan lingkungan di Instagram",
+  "typeChallange": "community",
+  "durationType": "weekly",
+  "point": 8,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d2726d"
+  },
+  "name": "Membuat konten edukasi lingkungan (video/tulisan)",
+  "typeChallange": "community",
+  "durationType": "monthly",
+  "point": 15,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d2726e"
+  },
+  "name": "Mengikuti aksi bersih-bersih komunitas",
+  "typeChallange": "community",
+  "durationType": "weekly",
+  "point": 15,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d2726f"
+  },
+  "name": "Bergabung dengan komunitas pecinta lingkungan",
+  "typeChallange": "community",
+  "durationType": "monthly",
+  "point": 10,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d27270"
+  },
+  "name": "Mengajak teman bersepeda ke sekolah/kampus",
+  "typeChallange": "community",
+  "durationType": "weekly",
+  "point": 12,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d27271"
+  },
+  "name": "Mengajak tetangga menanam pohon bersama",
+  "typeChallange": "community",
+  "durationType": "weekly",
+  "point": 14,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d27272"
+  },
+  "name": "Membuat poster edukasi polusi udara",
+  "typeChallange": "community",
+  "durationType": "monthly",
+  "point": 10,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d27273"
+  },
+  "name": "Menjadi relawan di acara lingkungan",
+  "typeChallange": "community",
+  "durationType": "monthly",
+  "point": 15,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d27274"
+  },
+  "name": "Melaporkan pembakaran sampah ilegal ke pihak berwenang",
+  "typeChallange": "reporting",
+  "durationType": "weekly",
+  "point": 15,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d27275"
+  },
+  "name": "Mengunggah laporan kondisi udara di sekitar rumah",
+  "typeChallange": "reporting",
+  "durationType": "weekly",
+  "point": 12,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d27276"
+  },
+  "name": "Melaporkan pembuangan limbah ke sungai",
+  "typeChallange": "reporting",
+  "durationType": "weekly",
+  "point": 15,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d27277"
+  },
+  "name": "Memfoto dan melaporkan pohon yang ditebang sembarangan",
+  "typeChallange": "reporting",
+  "durationType": "weekly",
+  "point": 15,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d27278"
+  },
+  "name": "Mengirim data kualitas udara ke sistem",
+  "typeChallange": "reporting",
+  "durationType": "weekly",
+  "point": 10,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d27279"
+  },
+  "name": "Melaporkan sumber polusi kendaraan di jalan",
+  "typeChallange": "reporting",
+  "durationType": "weekly",
+  "point": 12,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d2727a"
+  },
+  "name": "Melaporkan tumpukan sampah liar",
+  "typeChallange": "reporting",
+  "durationType": "weekly",
+  "point": 12,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d2727b"
+  },
+  "name": "Membagikan informasi perbaikan polusi yang berhasil",
+  "typeChallange": "reporting",
+  "durationType": "weekly",
+  "point": 10,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d2727c"
+  },
+  "name": "Menanam minimal 1 pohon",
+  "typeChallange": "planting",
+  "durationType": "weekly",
+  "point": 15,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d2727d"
+  },
+  "name": "Menanam 3 tanaman hias",
+  "typeChallange": "planting",
+  "durationType": "weekly",
+  "point": 12,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d2727e"
+  },
+  "name": "Menanam 5 bibit sayur",
+  "typeChallange": "planting",
+  "durationType": "weekly",
+  "point": 12,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d2727f"
+  },
+  "name": "Membuat pot dari barang bekas",
+  "typeChallange": "planting",
+  "durationType": "monthly",
+  "point": 10,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d27280"
+  },
+  "name": "Menyiram tanaman setiap hari selama seminggu",
+  "typeChallange": "planting",
+  "durationType": "weekly",
+  "point": 10,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d27281"
+  },
+  "name": "Membuat kebun kecil di halaman",
+  "typeChallange": "planting",
+  "durationType": "monthly",
+  "point": 15,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d27282"
+  },
+  "name": "Menanam tanaman penyerap polusi",
+  "typeChallange": "planting",
+  "durationType": "weekly",
+  "point": 12,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d27283"
+  },
+  "name": "Memberi pupuk organik ke tanaman",
+  "typeChallange": "planting",
+  "durationType": "weekly",
+  "point": 10,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d27284"
+  },
+  "name": "Merawat pohon yang sudah ditanam komunitas",
+  "typeChallange": "planting",
+  "durationType": "monthly",
+  "point": 12,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d27285"
+  },
+  "name": "Membagikan bibit tanaman ke teman",
+  "typeChallange": "planting",
+  "durationType": "weekly",
+  "point": 10,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d27286"
+  },
+  "name": "Membuat kompos organik untuk tanaman",
+  "typeChallange": "planting",
+  "durationType": "weekly",
+  "point": 12,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d27287"
+  },
+  "name": "Menanam pohon di sekolah/kampus",
+  "typeChallange": "planting",
+  "durationType": "monthly",
+  "point": 15,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d27288"
+  },
+  "name": "Membuat kompos dari sampah dapur",
+  "typeChallange": "waste_management",
+  "durationType": "weekly",
+  "point": 12,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d27289"
+  },
+  "name": "Mendaur ulang botol plastik jadi pot",
+  "typeChallange": "waste_management",
+  "durationType": "weekly",
+  "point": 10,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d2728a"
+  },
+  "name": "Memilah sampah elektronik",
+  "typeChallange": "waste_management",
+  "durationType": "monthly",
+  "point": 12,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d2728b"
+  },
+  "name": "Membawa sampah ke bank sampah",
+  "typeChallange": "waste_management",
+  "durationType": "weekly",
+  "point": 12,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d2728c"
+  },
+  "name": "Mengurangi sampah makanan",
+  "typeChallange": "waste_management",
+  "durationType": "weekly",
+  "point": 10,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d2728d"
+  },
+  "name": "Tidak membeli produk dengan kemasan berlebihan",
+  "typeChallange": "waste_management",
+  "durationType": "daily",
+  "point": 8,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d2728e"
+  },
+  "name": "Mendaur ulang kertas bekas jadi kerajinan",
+  "typeChallange": "waste_management",
+  "durationType": "monthly",
+  "point": 12,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d2728f"
+  },
+  "name": "Menggunakan ulang kantong plastik minimal 3 kali",
+  "typeChallange": "waste_management",
+  "durationType": "weekly",
+  "point": 8,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d27290"
+  },
+  "name": "Mengubah baju bekas jadi lap kain",
+  "typeChallange": "waste_management",
+  "durationType": "monthly",
+  "point": 10,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d27291"
+  },
+  "name": "Mengumpulkan minyak jelantah untuk diolah",
+  "typeChallange": "waste_management",
+  "durationType": "monthly",
+  "point": 10,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d27292"
+  },
+  "name": "Menyumbangkan barang bekas layak pakai",
+  "typeChallange": "waste_management",
+  "durationType": "monthly",
+  "point": 12,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d27293"
+  },
+  "name": "Mengurangi penggunaan sedotan plastik",
+  "typeChallange": "waste_management",
+  "durationType": "daily",
+  "point": 8,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d27294"
+  },
+  "name": "Carpooling dengan teman",
+  "typeChallange": "transportation",
+  "durationType": "weekly",
+  "point": 10,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d27295"
+  },
+  "name": "Bersepeda ke sekolah/kampus",
+  "typeChallange": "transportation",
+  "durationType": "weekly",
+  "point": 12,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d27296"
+  },
+  "name": "Menggunakan kendaraan listrik (jika ada)",
+  "typeChallange": "transportation",
+  "durationType": "monthly",
+  "point": 15,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d27297"
+  },
+  "name": "Naik transportasi umum 3 hari berturut-turut",
+  "typeChallange": "transportation",
+  "durationType": "weekly",
+  "point": 15,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d27298"
+  },
+  "name": "Tidak menggunakan kendaraan pribadi 1 hari penuh",
+  "typeChallange": "transportation",
+  "durationType": "weekly",
+  "point": 15,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d27299"
+  },
+  "name": "Menggunakan ojek sepeda daripada motor",
+  "typeChallange": "transportation",
+  "durationType": "weekly",
+  "point": 12,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d2729a"
+  },
+  "name": "Menggunakan transportasi umum 1 bulan penuh",
+  "typeChallange": "transportation",
+  "durationType": "monthly",
+  "point": 30,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d2729b"
+  },
+  "name": "Mematikan semua lampu saat tidur",
+  "typeChallange": "energy_saving",
+  "durationType": "daily",
+  "point": 8,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d2729c"
+  },
+  "name": "Menggunakan mode hemat energi di gadget",
+  "typeChallange": "energy_saving",
+  "durationType": "daily",
+  "point": 8,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d2729d"
+  },
+  "name": "Mencabut charger yang tidak terpakai",
+  "typeChallange": "energy_saving",
+  "durationType": "daily",
+  "point": 6,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d2729e"
+  },
+  "name": "Mengurangi pemakaian listrik 10% selama sebulan",
+  "typeChallange": "energy_saving",
+  "durationType": "monthly",
+  "point": 20,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d2729f"
+  },
+  "name": "Menggunakan lampu LED hemat energi",
+  "typeChallange": "energy_saving",
+  "durationType": "monthly",
+  "point": 15,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d272a0"
+  },
+  "name": "Mematikan TV jika tidak ditonton",
+  "typeChallange": "energy_saving",
+  "durationType": "daily",
+  "point": 5,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d272a1"
+  },
+  "name": "Menggunakan energi matahari untuk menjemur pakaian",
+  "typeChallange": "energy_saving",
+  "durationType": "weekly",
+  "point": 8,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d272a2"
+  },
+  "name": "Tidak menggunakan microwave selama 1 minggu",
+  "typeChallange": "energy_saving",
+  "durationType": "weekly",
+  "point": 10,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6885ec664a1923f6c3d272a3"
+  },
+  "name": "Membersihkan filter AC untuk efisiensi energi",
+  "typeChallange": "energy_saving",
+  "durationType": "monthly",
+  "point": 12,
+  "isActive": true
+}]
